@@ -23,7 +23,7 @@ class Article(BaseModel):
     pros: list[Pros]
     cons: list[Cons]
     uses: list[Uses]
-    tags: list[tags]
+    tags: list[Tags]
     uses: list[Uses]
     faq: list[FAQ]
     conclusion: str = Field(..., description='conclusion section of article')
